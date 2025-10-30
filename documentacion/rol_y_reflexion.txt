@@ -1,0 +1,5 @@
+Rol desempeñado:
+Mi rol en el proyecto fue el de Desarrolladora.
+Como desarrolladora, me encargue de implementar la funciones solicitadas, siguiendo las historias de usuario.
+
+El uso de scrum ayudo a mantener el orden del proyecto, ya que con este pude dividir el trabajo, y también gracias a los roles cada integrante sabe de que se tiene que encargar.

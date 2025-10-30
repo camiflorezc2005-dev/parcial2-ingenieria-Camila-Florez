@@ -1,0 +1,2 @@
+El conflicto surgió al momento de fusionar la rama hotfix-actualizacion con main, ya que ambas ramas modificaron en el archivo index el <h1>. 
+Lo que hice para solucionar el conflicto fue editar en el navegador y combinar ambas versiones del h1.

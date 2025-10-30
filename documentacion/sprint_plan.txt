@@ -1,0 +1,14 @@
+1. Objetivo del Sprint: Desarrollar una versión funcional de la interfaz que permita a los compradores visualizar los productos disponibles y filtrarlos por categoría.
+
+2. Historias seleccionadas para el Sprint 1
+- HU1: Como comprador, quiero poder visualizar una lista de productos disponibles con su nombre, precio y categoría, para poder elegir fácilmente qué comprar.
+- HU2: Como comprador, quiero poder filtrar los productos por categoría, para poder encontrar mas rápido los productos que necesito.
+
+3. Tareas específicas del Sprint
+- Diseñar la pagina principal de los productos.
+- Implementar la lista de productos.
+- Crear el filtrado por categorías
+
+4. Duración estimada del sprint (en días)
+- 10 días 
+

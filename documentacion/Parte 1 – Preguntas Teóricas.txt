@@ -1,0 +1,4 @@
+Parte 1 – Preguntas Teóricas
+- Scrum: Scrum ayuda a mantener la productividad y la organización del equipo porque establece una forma clara de trabajar basada en transparencia, inspección y planificación, en esta metodología utilizamos 3 roles definidos el producto owner quien gestiona las prioridades, el scrum máster que sería como el líder del equipo, y el equipo de desarrollo que son los que construyen el producto. Además, scrum utiliza eventos principales que nos ayudan a organizar y mejorar la productividad del proyecto. 
+
+- Git y GitHub: Git y GitHub facilitan el trabajo colaborativo ya que gracias a ellas varios desarrolladores puedan trabajar al mismo tiempo en el mismo proyecto, las ramas lo que hacen es ayudarnos a agregar nuevas funciones sin afectar directamente el main en cambio cuando trabajamos en el main si cometemos un error esto afecta la versión principal del proyecto. 

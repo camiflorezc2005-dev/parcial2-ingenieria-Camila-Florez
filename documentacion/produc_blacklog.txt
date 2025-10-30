@@ -1,0 +1,23 @@
+1. Historia de usuario 2
+
+- Descripción: "Como comprador, quiero poder filtrar los productos por categoría, para poder encontrar mas rápido los productos que necesito"
+
+- Criterios de aceptación: Debe tener un menú con las categorías. Al seleccionar una categoría, deben estar solamente los productos que corresponden. El filtro debe  				   poder quitarse para volver a todos los productos.
+
+- Prioridad: Alta
+
+2. Historia de usuario 3
+
+- Descripción: "Como comprador, agregar mis productos a un carrito de compras, para poder mirar y confirmar mis compras"
+
+- Criterios de aceptación: Cada producto debe tener un botón con la opción de agregar al carrito. El carrito debe tener los productos agregados. El carrito debe mostrar 			   el total a pagar
+
+- Prioridad: Alta
+
+3. Historia de usuario 4
+
+- Descripción: "Como comprador, quiero ver los detalles del producto, para poder informarme sobre lo que voy a comprar"
+
+- Criterios de aceptación: Al hacer clic en un producto, se deberá abrir una vista con informacion del producto. Se debe incluir una imagen del producto. Se debe incluir 			 una descripción detallada del producto con el precio y la categoría.
+
+- Prioridad: Media

@@ -1,0 +1,3 @@
+Propuesta de filtro:
+- Agregar un menú desplegable con categorías.
+- Filtrar los productos mostrados en la tabla según la categoría seleccionada.
